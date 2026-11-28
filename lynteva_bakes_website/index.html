@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Beautiful classic, premium and custom cakes from Lynteva Bakes.">
+  <title>Lynteva Bakes | Cakes Made With Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Lynteva Bakes home">Lynteva Bakes</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#cakes">Our Cakes</a>
+      <a href="#custom">Custom Cakes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-decoration decoration-one">✧</div>
+      <div class="hero-content">
+        <p class="eyebrow">BAKED WITH LOVE</p>
+        <h1>Lynteva Bakes</h1>
+        <p class="hero-copy">A little sweetness makes every moment special.</p>
+        <a class="button button-dark" href="#cakes">Explore our menu</a>
+      </div>
+      <div class="hero-decoration decoration-two">❀</div>
+    </section>
+
+    <section class="section menu-section" id="cakes">
+      <div class="section-heading">
+        <p class="eyebrow">FRESHLY BAKED FOR YOU</p>
+        <h2>Our Cake Menu</h2>
+        <p>Choose your favourite flavour and size.</p>
+      </div>
+
+      <div class="cake-grid">
+        <article class="cake-card">
+          <div class="card-top">
+            <span class="card-number">01</span>
+            <span class="small-label">TIMELESS FAVOURITES</span>
+          </div>
+          <h3>Classic Cakes</h3>
+          <p class="flavours"><strong>Flavours</strong><br>Vanilla · Chocolate · Marble · Red Velvet · Orange · Lemon</p>
+          <ul class="price-list">
+            <li><span>1kg</span><strong>Ksh 2,200</strong></li>
+            <li><span>1.5kg</span><strong>Ksh 3,000</strong></li>
+            <li><span>2kg</span><strong>Ksh 3,800</strong></li>
+            <li><span>2.5kg</span><strong>Ksh 4,500</strong></li>
+          </ul>
+          <button class="order-button" data-item="Classic Cake">Order this cake <span>↗</span></button>
+        </article>
+
+        <article class="cake-card featured">
+          <div class="card-top">
+            <span class="card-number">02</span>
+            <span class="small-label">A LITTLE EXTRA</span>
+          </div>
+          <h3>Premium Cakes</h3>
+          <p class="note">(Premium cakes have fillings)</p>
+          <p class="flavours"><strong>Flavours</strong><br>Chocolate Fudge · Black Forest · Pineapple · Passion</p>
+          <ul class="price-list">
+            <li><span>1kg</span><strong>Ksh 2,700</strong></li>
+            <li><span>1.5kg</span><strong>Ksh 3,500</strong></li>
+            <li><span>2kg</span><strong>Ksh 4,300</strong></li>
+            <li><span>2.5kg</span><strong>Ksh 5,000</strong></li>
+          </ul>
+          <button class="order-button" data-item="Premium Cake">Order this cake <span>↗</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="custom-section" id="custom">
+      <div class="custom-copy">
+        <p class="eyebrow">MADE JUST FOR YOU</p>
+        <h2>Your idea, our creation.</h2>
+        <p>Celebrate your special moments with a cake made to match your style. Custom designs, flavours, fillings and frosting.</p>
+        <button class="button button-outline" data-item="Custom Cake">Enquire about a custom cake</button>
+      </div>
+      <div class="custom-prices">
+        <h3>Custom Cakes</h3>
+        <ul class="price-list">
+          <li><span>1kg</span><strong>Ksh 2,800</strong></li>
+          <li><span>1.5kg</span><strong>Ksh 3,800</strong></li>
+          <li><span>2kg</span><strong>Ksh 4,800</strong></li>
+          <li><span>2.5kg</span><strong>Ksh 5,800</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section addons-section">
+      <div class="section-heading">
+        <p class="eyebrow">THE FINISHING TOUCH</p>
+        <h2>Add-ons</h2>
+        <p>Make your cake even more special.</p>
+      </div>
+      <div class="addons-grid">
+        <div class="addon"><span class="addon-icon">✦</span><div><h3>Extra filling</h3><p>Ksh 250</p></div></div>
+        <div class="addon"><span class="addon-icon">✧</span><div><h3>Sprinkles / toppings</h3><p>Ksh 300</p></div></div>
+        <div class="addon"><span class="addon-icon">♡</span><div><h3>Cake topper</h3><p>Ksh 350</p></div></div>
+      </div>
+      <p class="delivery-note">Delivery is available at an additional fee.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">LET'S MAKE IT A SWEET CELEBRATION</p>
+      <h2>Ready to place an order?</h2>
+      <p>Get in touch and let's make something lovely.</p>
+      <a class="button button-light" id="whatsappLink" href="https://wa.me/254710543557" target="_blank" rel="noopener">Order on WhatsApp ↗</a>
+      <p class="phone">0710543557</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="#home">Lynteva Bakes</a>
+    <p>Made with care, baked with love.</p>
+    <p class="copyright">© <span id="year"></span> Lynteva Bakes. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
